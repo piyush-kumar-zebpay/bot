@@ -1,0 +1,27 @@
+{
+    "channels": {
+        "slack-bot-test": {
+            "enabled": true,
+            "id": "YOUR_CHANNEL_ID",
+            "description": "Channel to test slack bot"
+        }
+    },
+    "messages": {
+        "hi-test-bot": {
+            "enabled": true,
+            "pattern": "hi test-bot",
+            "response": "Hi, I'm Test Bot. I got your message!"
+        },
+        "hello": {
+            "enabled": true,
+            "pattern": "hello",
+            "response": "Hello from here!"
+        }
+    },
+    "commands": {
+        "/hi": {
+            "enabled": true,
+            "response": "Hi, I'm Test Bot. I got your command!"
+        }
+    }
+}

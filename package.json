@@ -1,0 +1,19 @@
+{
+  "name": "bot",
+  "version": "1.0.0",
+  "description": "Slack Bot",
+  "license": "ISC",
+  "author": "Piku",
+  "type": "module",
+  "main": "src",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.6.0",
+    "@slack/rtm-api": "^7.0.4",
+    "@slack/web-api": "^7.13.0",
+    "dotenv": "^17.2.3"
+  }
+}

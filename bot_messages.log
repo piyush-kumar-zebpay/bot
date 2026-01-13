@@ -1,0 +1,250 @@
+2026-01-12T09:24:08.406Z | *Branch*
+develop
+*BUILD*
+DEBUG
+*DESCRIPTION*
+ef
+*ENV*
+UAT
+*TESTER GROUPS*
+qa
+2026-01-12T09:31:12.262Z | *Branch*
+develop
+*BUILD*
+DEBUG
+*DESCRIPTION*
+df
+*ENV*
+UAT
+*TESTER GROUPS*
+qa
+2026-01-12T09:35:25.116Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+ef
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T09:40:09.402Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+dfs
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T09:46:09.701Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+this is a build which is first creted from slack
+*ENV*
+Prod
+*TESTER GROUPS*
+devs
+2026-01-12T09:46:53.185Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+this is first from slack
+*ENV*
+Prod
+*TESTER GROUPS*
+devs
+2026-01-12T10:02:20.623Z | *Branch*
+develop
+*BUILD*
+Release
+*DESCRIPTION*
+sx
+*ENV*
+Prod
+*TESTER GROUPS*
+qa
+2026-01-12T10:02:40.496Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+sax
+*ENV*
+Prod
+*TESTER GROUPS*
+qa
+2026-01-12T10:07:38.143Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+sdcdc
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:14:00.110Z | *Branch*
+master
+*BUILD*
+Release
+*DESCRIPTION*
+this is release build
+*ENV*
+Prod
+*TESTER GROUPS*
+qa
+2026-01-12T10:14:21.938Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+esdd
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:14:51.124Z | *Branch*
+develop
+*BUILD*
+Release
+*DESCRIPTION*
+this is release build
+*ENV*
+Prod
+*TESTER GROUPS*
+qa
+2026-01-12T10:15:03.320Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+ds
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:15:25.896Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+edwdfwe
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:18:50.369Z | *Branch*
+master
+*BUILD*
+Debug
+*DESCRIPTION*
+asdc
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:19:26.150Z | *Branch*
+master
+*BUILD*
+Debug
+*DESCRIPTION*
+sadsa
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:23:38.908Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+this is a test
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:33:49.586Z | *Branch*
+master
+*BUILD*
+Release
+*DESCRIPTION*
+wefewf
+*ENV*
+Prod
+*TESTER GROUPS*
+devs
+2026-01-12T10:34:28.552Z | *Branch*
+master
+*BUILD*
+Release
+*DESCRIPTION*
+sdf
+*ENV*
+Prod
+*TESTER GROUPS*
+devs
+2026-01-12T10:41:48.864Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+fdgd
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:44:05.711Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+sdf
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:50:15.603Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+wsefw
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:50:37.635Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+sfsdw
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
+2026-01-12T10:58:21.056Z | *Branch*
+master
+*BUILD*
+Release
+*DESCRIPTION*
+edwff
+*ENV*
+Prod
+*TESTER GROUPS*
+devs
+2026-01-12T10:59:29.318Z | *Branch*
+develop
+*BUILD*
+Debug
+*DESCRIPTION*
+swqdqeq
+*ENV*
+Uat
+*TESTER GROUPS*
+qa
